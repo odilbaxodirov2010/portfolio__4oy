@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="./main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <header class=" fixed top-0 left-0 right-0 z-10 text-white">
+        <nav class="flex justify-between items-center my-container h-24 ">
+            <a href="./index.html" class="logo text-3xl font-bold">Odil.</a>
+
+            <ul class="md:flex items-center gap-14 hidden">
+                <li>
+                    <a href="#home" class="uppercase text-[13px] hover:text-yellow-400">home</a>
+                </li>
+                 <li>
+                    <a href="#about" class="uppercase text-[13px] hover:text-yellow-400">about</a>
+                </li>
+                 <li>
+                    <a href="#myobilities" class="uppercase text-[13px] hover:text-yellow-400">my obilities</a>
+                </li>
+                 <li>
+                    <a href="#works" class="uppercase text-[13px] hover:text-yellow-400">works</a>
+                </li> 
+                <li>
+                    <a href="#blog" class="uppercase text-[13px] hover:text-yellow-400">blog</a>
+                </li>
+                <li>
+                    <a href="#contact" class="uppercase text-[13px] hover:text-yellow-400">contact</a>
+                </li>
+            </ul>
+
+            <a href="#" id="burger" class="text-2xl md:hidden">
+                <i class="fa-solid fa-bars"></i>
+            </a>
+        </nav>
+    </header>
+
+    <!-- --MOBILE MENU-- -->
+      <ul id="menu" class="flex flex-col items-center justify-center
+       gap-8 md:hidden absolute left-0 top-0 bottom-0 bg-white w-60
+        -translate-x-full transition-transform duration-300">
+                <li>
+                    <a href="#home" class="uppercase text-[13px] hover:text-yellow-400">home</a>
+                </li>
+                 <li>
+                    <a href="#about" class="uppercase text-[13px] hover:text-yellow-400">about</a>
+                </li>
+                 <li>
+                    <a href="#myobilities" class="uppercase text-[13px] hover:text-yellow-400">my obilities</a>
+                </li>
+                 <li>
+                    <a href="#works" class="uppercase text-[13px] hover:text-yellow-400">works</a>
+                </li> 
+                <li>
+                    <a href="#blog" class="uppercase text-[13px] hover:text-yellow-400">blog</a>
+                </li>
+                <li>
+                    <a href="#contact" class="uppercase text-[13px] hover:text-yellow-400">contact</a>
+                </li>
+            </ul>
+
+    <main>
+        <section id="home" class="flex items-center justify-center bg-[url(/images/hero-bg.jpg)] h-screen bg-center bg-cover">
+            <div class="my-container">
+                <h1 id="typing" class="text-7xl md:text-8xl text-white font-semibold tracking-tighter h-24 md:h-30"></h1>
+
+                <ul class="flex items-center justify-center gap-8">
+                    <li>
+                        <a href="#" class="text-white text-2xl hover:text-gray-300">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </li>
+                     <li>
+                        <a href="#" class="text-white text-2xl hover:text-gray-300">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </li>
+                     <li>
+                        <a href="#" class="text-white text-2xl hover:text-gray-300">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </li>
+                     <li>
+                        <a href="#" class="text-white text-2xl hover:text-gray-300">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </li>
+                     <li>
+                        <a href="#" class="text-white text-2xl hover:text-gray-300">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="my-container section-pb flex md:flex-row flex-col items-center gap-10">
+                <img src="images/jersey_saved.jpg" class="w-full md:w-1/3">
+
+                <div>
+                    <h2 class="text-neutral-800 text-4xl/12 md:text-5xl/16 md:max-w-xl">
+                        I’m Odil, Web Designer & Web Developer from Uzbekistan, Tashkent.
+                    </h2>
+                    <p class="text-gray-500 mt-8 mb-15 text-sm/7 md:text-base/9">
+                        I have rich experience in website design & building and customization. Also, I am good at HTML, CSS, JavaScript. I love to talk with you about our unique approach. Feel free to contact me writing an email with your project idea.
+                    </p>
+                    <a href="#" class="bg-yellow-400 text-sm text-neutral-800 p-3 tracking-widest hover:bg-yellow-300">Download Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="myobilities" class="bg-gray-100">
+            <div class="my-container sections-pb">
+                <h3 class="text-4xl text-neutral-800 pt-4">What I do</h3>
+
+                <div class="flex md:flex-row flex-col mt-10 gap-14">
+                    <div>
+                        <i class="fa-solid fa-layer-group text-4xl text-yellow-400"></i>
+                        <h5 class="text-neutral-800 text-sm tracking-widest my-3 font-semibold uppercase">UI/UX Design</h5>
+                        <p class="text-gray-400 text-sm">
+                            Qulay va zamonaviy interfeyslar yaratamiz. Dizayn foydalanuvchi uchun sodda, tushunarli bo‘ladi.
+                        </p>
+                    </div>
+                     <div>
+                        <i class="fa-solid far fa-lightbulb text-4xl text-yellow-400"></i>
+                        <h5 class="text-neutral-800 text-sm tracking-widest my-3 font-semibold uppercase">Brands Identify</h5>
+                        <p class="text-gray-400 text-sm">
+                            Brendingizni ajratib turadigan vizual uslub yaratamiz. Logotip va identifikatsiya bir xil konsepsiyada bo‘ladi.
+                        </p>
+                    </div>
+                     <div>
+                        <i class="fa-solid fa-wand-magic-sparkles text-4xl text-yellow-400"></i>
+                        <h5 class="text-neutral-800 text-sm tracking-widest my-3 font-semibold uppercase">Web Designer</h5>
+                        <p class="text-gray-400 text-sm">
+                            Responsiv va chiroyli web-saytlar ishlab chiqamiz. Har bir sahifa qulaylik va dizayn balansi asosida yaratiladi.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex md:flex-row flex-col mt-10 gap-14 pb-4">
+                    <div>
+                        <i class="fa-brands fa-android text-4xl text-yellow-400"></i>
+                        <h5 class="text-neutral-800 text-sm tracking-widest my-3 font-semibold uppercase">Mobile App</h5>
+                        <p class="text-gray-400 text-sm">
+                            Sodda va tez ishlaydigan mobil ilovalar yaratamiz. Dizayn va funksionallik birgalikda ishlaydi.
+                        </p>
+                    </div>
+                     <div>
+                        <i class="fa-solid fa-chart-simple text-4xl text-yellow-400"></i>
+                        <h5 class="text-neutral-800 text-sm tracking-widest my-3 font-semibold uppercase">Analytics</h5>
+                        <p class="text-gray-400 text-sm">
+                            Ma’lumotlarni tahlil qilib, samarali qarorlar qabul qilishga yordam beramiz. Aniq tahlil — aniq natija.
+                        </p>
+                    </div>
+                     <div>
+                        <i class="fa-solid fa-camera text-4xl text-yellow-400 "></i>
+                        <h5 class="text-neutral-800 text-sm tracking-widest my-3 font-semibold uppercase">Photography</h5>
+                        <p class="text-gray-400 text-sm">
+                            Brendingiz yoki mahsulotlaringiz uchun sifatli suratga olish xizmatlari. Estetik va professional ko‘rinish kafolatlanadi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="works">
+            <div class="my-container sections-pb ">
+                <h3 class="text-4xl text-neutral-800 pt-4 ">Recent Works</h3>
+
+                <div class="flex md:flex-row flex-col gap-14 mt-14 ">
+                    <a href="https://odilbaxodirov2010.github.io/lesailes/" class="hover:translate-y-3 transition-transform duration-300">
+                        <img src="./images/converted_image.jpg">
+                    </a>
+                     <a href="https://odilbaxodirov2010.github.io/PayAPI/"class="hover:translate-y-3 transition-transform duration-300">
+                        <img src="./images/payapi_converted.jpg">
+                    </a>
+                     <a href="https://odilbaxodirov2010.github.io/marketplace/"class="hover:translate-y-3 transition-transform duration-300">
+                        <img src="./images/marketplace_converted.jpg">
+                    </a>
+                </div>
+                <div class="flex md:flex-row flex-col gap-14 mt-14 pb-5">
+                    <a href="https://odilbaxodirov2010.github.io/3oy__imtixon/"class="hover:translate-y-3 transition-transform duration-300">
+                        <img src="./images/cs.png">
+                    </a>
+                     <a href="https://yahyo0508.github.io/yahyokrasavchik/"class="hover:translate-y-3 transition-transform duration-300">
+                        <img src="./images/cofeeroaster.png">
+                    </a>
+                     <a href="https://odilbaxodirov2010.github.io/2oy1dars/"class="hover:translate-y-3 transition-transform duration-300">
+                        <img src="./images/mars.png">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="bg-gray-100">
+            <div class="my-container sections-pb">
+                <h3 class="text-4xl text-neutral-800 pt-4">Latest Blogs</h3>
+
+                <div class="flex md:flex-row flex-col gap-14 mt-10 pb-4">
+                    <div>
+                        <img src="./images/blog1.jpg">
+                        <h4 class="text-xl text-neutral-800 font-semibold mt-8 uppercase ">Ajoyib natijalarga erishadigan ochilish sahifasini yarating</h4>
+                        <p class="text-gray-400 text-sm/7 mt-3">
+                            Optimal sahifa fokus! Natijalar shoshilinch keladi. Aniq qiymat taklifi konversiyani oshiradi.
+                            Yuqori tezlik mijozni saqlaydi. Sinov har doim kerak.
+                        </p>
+                        <div class="mt-10 flex justify-between items-center">
+                            <a href="#" class="bg-yellow-400 text-sm text-neutral-800 p-3 tracking-widest hover:bg-yellow-300">Read More</a>
+                            <span class="text-sm text-gray-400">November, 17</span>
+                        </div>
+                    </div>
+                     <div>
+                        <img src="./images/blog2.jpg">
+                        <h4 class="text-xl text-neutral-800 font-semibold mt-8 uppercase "> Veb-dizaynda martaba boshlash va o'sish</h4>
+                        <p class="text-gray-400 text-sm/7 mt-3">
+                            Muvaffaqiyat yo'li qadamlari. Dizayn asoslari muhimdir. Portfolio kuchli bo'lishi shart.
+                             Yangi trendlarni o'rganing. Tajriba har yerda kerak.
+                        </p>
+                        <div class="mt-10 flex justify-between items-center">
+                            <a href="#" class="bg-yellow-400 text-sm text-neutral-800 p-3 tracking-widest hover:bg-yellow-300">Read More</a>
+                            <span class="text-sm text-gray-400">November, 17</span>
+                        </div>
+                    </div>
+                     <div>
+                        <img src="./images/blog3.jpg">
+                        <h4 class="text-xl text-neutral-800 font-semibold mt-8 uppercase">Dizaynerlar kelajakka qanday tayyorgarlik ko'rishlari mumkin?</h4>
+                        <p class="text-gray-400 text-sm/7 mt-3">
+                           Kelajak o'zgarishlari. AI bilan do'stlashish kerak. 
+                           Veb 3.0 texnologiyalari. Dizayn tizimi talabdir.
+                        </p>
+                        <div class="mt-10 flex justify-between items-center">
+                            <a href="#" class="bg-yellow-400 text-sm text-neutral-800 p-3 tracking-widest hover:bg-yellow-300">Read More</a>
+                            <span class="text-sm text-gray-400">November, 17</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION  -->
+         <section id="contact">
+            <div class="my-container sections-pb">
+                <h3 class="text-4xl text-neutral-800 pt-4">Contact Us</h3>
+
+                <form>
+                    <div class="flex md:flex-row flex-col mt-10 gap-10">
+                        <input type="text" name="name" placeholder="Name" autocomplete="off" class="field flex-1 border-b-2 border-gray-100 py-3 placeholder-gray-500 text-sm">
+                        <input type="text" name="number" placeholder="Number" class="field flex-1 border-b-2 border-gray-100 py-3 placeholder-gray-500 text-sm">
+                    </div>
+                    <div class="flex md:flex-row flex-col mt-10 gap-10">
+                        <input type="email" name="email" placeholder="Email" autocomplete="off" class="field flex-1 border-b-2 border-gray-100 py-3 placeholder-gray-500 text-sm">
+                        <input type="text" name="subject" placeholder="subject" class="field flex-1 border-b-2 border-gray-100 py-3 placeholder-gray-500 text-sm">
+                    </div>
+                    <div class="mt-10">
+                        <textarea name="message" placeholder="Message" class="field resize-none w-full h-32 border-b-2 border-gray-100 placeholder-gray-500 text-sm"></textarea>
+                    </div>
+                    <div class="mt-10 mb-10">
+                        <a href="#" class="bg-yellow-400 text-sm text-neutral-800 p-3 tracking-widest hover:bg-yellow-300">Send Message</a>
+                    </div>
+                </form>
+            </div>
+         </section>
+    </main>
+
+    <footer class="bg-gray-100 ">
+        <div class="flex items-center justify-center flex-col py-15 text-center">
+            <ul class="flex gap-5">
+                    <li class="h-10 w-10 border-2 border-gray-200 rounded-full leading-10">
+                        <a href="#" class="text-neutral-800 text-xl">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </li>
+                     <li class="h-10 w-10 border-2 border-gray-200 rounded-full leading-10 hover:border-neutral-800 transition:all duration-300">
+                        <a href="#" class="text-neutral-800 text-xl">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </li>
+                     <li class="h-10 w-10 border-2 border-gray-200 rounded-full leading-10 hover:border-neutral-800 transition:all duration-300">
+                        <a href="#" class="text-neutral-800 text-xl">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </li>
+                     <li class="h-10 w-10 border-2 border-gray-200 rounded-full leading-10 hover:border-neutral-800 transition:all duration-300">
+                        <a href="#" class="text-neutral-800 text-xl">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </li>
+                     <li class="h-10 w-10 border-2 border-gray-200 rounded-full leading-10 hover:border-neutral-800 transition:all duration-300">
+                        <a href="#" class="text-neutral-800 text-xl">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a>
+                    </li>
+                </ul> 
+                <div class="mt-5">
+                    <p class="text-sm text-gray-500">&copy;2025 Odil. all rights reserved.</p>
+                </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
